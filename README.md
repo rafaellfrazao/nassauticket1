@@ -12,6 +12,8 @@ Controlar emissão, fila, chamada e atendimento de senhas, com painel de chamada
 |------|-----------|-------|
 | Rafael Frazão da Cunha Brasil | 01931995 | Scrum Master |
 | João Victor da Costa Sereno | 01927475 | Desenvolvedor |
+| Gabriel Fagundes do Nascimento | 01828630 | Desenvolvedor |
+
 
 > Ajuste os papéis conforme o grupo (Scrum Master: um; Documentador, Desenvolvedor e Testador: um ou mais).
 

@@ -1,0 +1,18 @@
+# Dependências
+node_modules/
+# Build
+dist/
+build/
+# Variáveis de ambiente e dados locais
+.env
+.env.*
+!.env.example
+backend/data.json
+# Logs
+*.log
+npm-debug.log*
+# SO / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
